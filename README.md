@@ -201,7 +201,7 @@ Heute habe ich die Anzeige beim Fragen und Antworten verbessert. Man kann jetzt 
 
 **Joshua**
 - [x] Den Ballstühlen die Sitzfunktion hinzufügen (dezentral a.)
-- [ ] Eine Wand zwischen normalen Stühlen und den Fussball Stühlen erstellen damit man erst mit den Fussball Stühlen spielen kann wenn man einen genauen Geld betrag hat.
-- [ ] Map zum Stadion wechseln
-- [ ] Gestaltung der Map anpassen. Mehr in Richtung Fussball
-- [ ] Easter eggs hinzufügen
+- [x] Eine Wand zwischen normalen Stühlen und den Fussball Stühlen erstellen damit man erst mit den Fussball Stühlen spielen kann wenn man einen genauen Geld betrag hat.
+- [x] Map zum Stadion wechseln
+- [x] Gestaltung der Map anpassen. Mehr in Richtung Fussball
+- [x] Easter eggs hinzufügen
