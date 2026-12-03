@@ -186,11 +186,14 @@ Heute habe ich die Anzeige beim Fragen und Antworten verbessert. Man kann jetzt 
 - [ ] Spieler ausschliessen können: Namen durch Anklicken durchstreichen und durch erneutes Anklicken wieder aktivieren. Bei einer neuen Runde werden alle Markierungen zurückgesetzt.
 
 **Maja**
-- [x] Den Ballstühlen die Sitzfunktion hinzufügen (dezentral a.)
+- [x] Den Ballstühlen die Sitzfunktion hinzufügen 
 - [x] Den Ballstühlen die Funktion hinzufügen das spiel zu starten
 - [x] Die Ballstühle auch auf die andere Seite mit den Tischen hinzufügen
 - [x] Eine Wand zwischen normalen Stühlen und den Fussball Stühlen erstellen damit man erst mit den Fussball Stühlen spielen kann wenn man einen genauen Geld betrag hat.
 - [x] Easter eggs hinzufügen
+
+Heute habe ich mit den ballstühlen die sitzfunktion hinzugefügt und erstellte auf der anderen Seite mehr von diesen speziellen Stühlen. Danach stellte ich sicher das man auf den ball stühlen ein Spiel gegen jemanden spielen könnte. Danach setzte ich mit Joshua zusammen eine wand zwischen normalen und spezialen stühlen und erstellte die Funktion dass man erst,wenn man einen bestimmten Geld Betrag hat Zugriff auf die Ball stühle hat. Als ich dass alles erledigt habe, baute ich aus Spass noch einen easter Egg ein und zwar eine goldige Kugel auf der Palme. wenn man diese berührt wird leben abgenommen und man bekommt 50 CHF. 
+
 
 **Mina**
 - [ ] Herausfinden, warum das Geld beim Verlassen des Spiels nicht richtig gespeichert wird.
@@ -200,7 +203,7 @@ Heute habe ich die Anzeige beim Fragen und Antworten verbessert. Man kann jetzt 
 - [ ] Das Geldsystem testen und mögliche Fehler beim Speichern und Laden beheben.
 
 **Joshua**
-- [x] Den Ballstühlen die Sitzfunktion hinzufügen (dezentral a.)
+- [x] Den Ballstühlen die Sitzfunktion hinzufügen
 - [x] Eine Wand zwischen normalen Stühlen und den Fussball Stühlen erstellen damit man erst mit den Fussball Stühlen spielen kann wenn man einen genauen Geld betrag hat.
 - [x] Map zum Stadion wechseln
 - [x] Gestaltung der Map anpassen. Mehr in Richtung Fussball
