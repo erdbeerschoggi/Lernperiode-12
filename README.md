@@ -189,8 +189,8 @@ Heute habe ich die Anzeige beim Fragen und Antworten verbessert. Man kann jetzt 
 - [x] Den Ballstühlen die Sitzfunktion hinzufügen (dezentral a.)
 - [x] Den Ballstühlen die Funktion hinzufügen das spiel zu starten
 - [x] Die Ballstühle auch auf die andere Seite mit den Tischen hinzufügen
-- [ ] Eine Wand zwischen normalen Stühlen und den Fussball Stühlen erstellen damit man erst mit den Fussball Stühlen spielen kann wenn man einen genauen Geld betrag hat.
-- [ ] Easter eggs hinzufügen
+- [x] Eine Wand zwischen normalen Stühlen und den Fussball Stühlen erstellen damit man erst mit den Fussball Stühlen spielen kann wenn man einen genauen Geld betrag hat.
+- [x] Easter eggs hinzufügen
 
 **Mina**
 - [ ] Herausfinden, warum das Geld beim Verlassen des Spiels nicht richtig gespeichert wird.
