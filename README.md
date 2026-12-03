@@ -194,7 +194,7 @@ Die Oberfläche wurde an den ursprünglichen Spielstil angepasst. Neu gibt es ei
 - [x] Eine Wand zwischen normalen Stühlen und den Fussball Stühlen erstellen damit man erst mit den Fussball Stühlen spielen kann wenn man einen genauen Geld betrag hat.
 - [x] Easter eggs hinzufügen
 
-Heute habe ich mit den ballstühlen die sitzfunktion hinzugefügt und erstellte auf der anderen Seite mehr von diesen speziellen Stühlen. Danach stellte ich sicher das man auf den ball stühlen ein Spiel gegen jemanden spielen könnte. Danach setzte ich mit Joshua zusammen eine wand zwischen normalen und spezialen stühlen und erstellte die Funktion dass man erst,wenn man einen bestimmten Geld Betrag hat Zugriff auf die Ball stühle hat. Als ich dass alles erledigt habe, baute ich aus Spass noch einen easter Egg ein und zwar eine goldige Kugel auf der Palme. wenn man diese berührt wird leben abgenommen und man bekommt 50 CHF. 
+Heute habe ich mit den Ballstühlen die Sitzfunktion hinzugefügt und auf der anderen Seite mehr von diesen speziellen Stühlen erstellt. Danach stellte ich sicher, dass man auf den Ballstühlen ein Spiel gegen jemanden spielen könnte. Danach setzte ich mit Joshua zusammen eine Wand zwischen normalen und speziellen Stühlen und erstellte die Funktion, dass man erst, wenn man einen bestimmten Geldbetrag hat, Zugriff auf die Ballstühle hat. Als ich das alles erledigt hatte, baute ich aus Spass noch ein Easter Egg ein, und zwar eine goldige Kugel auf der Palme. Wenn man diese berührt, wird Leben abgenommen und man bekommt 50 CHF. 
 
 
 **Mina**
