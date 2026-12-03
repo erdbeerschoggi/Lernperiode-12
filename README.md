@@ -179,11 +179,13 @@ Heute habe ich die Anzeige beim Fragen und Antworten verbessert. Man kann jetzt 
 ## Nächste Woche
 
 **Nena**
-- [ ] Einen kleinen Konfetti-Effekt beim richtigen Erraten eines Spielers ergänzen.
-- [ ] Ursprüngliches Spieldesign wieder aufnehmen: Farben, Buttons und Anordnung an das Design vom Anfang anpassen, damit die Oberfläche wieder diesen Spielcharakter erhält und übersichtlich bleibt.
-- [ ] Aktuelle Funktionen im neuen Design erhalten und testen: Alle bestehenden Funktionen in die angepasste Oberfläche übernehmen.
-- [ ] Spielernamen als Übersicht anzeigen: Alle möglichen Fussballspieler mit ihrem Namen anzeigen.
-- [ ] Spieler ausschliessen können: Namen durch Anklicken durchstreichen und durch erneutes Anklicken wieder aktivieren. Bei einer neuen Runde werden alle Markierungen zurückgesetzt.
+- [x] Einen kleinen Konfetti-Effekt beim richtigen Erraten eines Spielers ergänzen.
+- [x] Ursprüngliches Spieldesign wieder aufnehmen: Farben, Buttons und Anordnung an das Design vom Anfang anpassen, damit die Oberfläche wieder diesen Spielcharakter erhält und übersichtlich bleibt.
+- [x] Aktuelle Funktionen im neuen Design erhalten und testen: Alle bestehenden Funktionen in die angepasste Oberfläche übernehmen.
+- [x] Spielernamen als Übersicht anzeigen: Alle möglichen Fussballspieler mit ihrem Namen anzeigen.
+- [x] Spieler ausschliessen können: Namen durch Anklicken durchstreichen und durch erneutes Anklicken wieder aktivieren. Bei einer neuen Runde werden alle Markierungen zurückgesetzt.
+
+Die Oberfläche wurde an den ursprünglichen Spielstil angepasst. Neu gibt es einen kurzen Konfetti-Effekt beim Sieg und eine Übersicht aller Fussballspielernamen. Namen können durch Anklicken ausgeschlossen und wieder aktiviert werden. Bei jeder neuen Runde werden die Markierungen zurückgesetzt. 
 
 **Maja**
 - [x] Den Ballstühlen die Sitzfunktion hinzufügen 
