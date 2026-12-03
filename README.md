@@ -186,9 +186,9 @@ Heute habe ich die Anzeige beim Fragen und Antworten verbessert. Man kann jetzt 
 - [ ] Spieler ausschliessen können: Namen durch Anklicken durchstreichen und durch erneutes Anklicken wieder aktivieren. Bei einer neuen Runde werden alle Markierungen zurückgesetzt.
 
 **Maja**
-- [ ] Den Ballstühlen die Sitzfunktion hinzufügen (dezentral a.)
-- [ ] Den Ballstühlen die Funktion hinzufügen das spiel zu starten
-- [ ] Die Ballstühle auch auf die andere Seite mit den Tischen hinzufügen
+- [x] Den Ballstühlen die Sitzfunktion hinzufügen (dezentral a.)
+- [x] Den Ballstühlen die Funktion hinzufügen das spiel zu starten
+- [x] Die Ballstühle auch auf die andere Seite mit den Tischen hinzufügen
 - [ ] Eine Wand zwischen normalen Stühlen und den Fussball Stühlen erstellen damit man erst mit den Fussball Stühlen spielen kann wenn man einen genauen Geld betrag hat.
 - [ ] Easter eggs hinzufügen
 
@@ -200,7 +200,7 @@ Heute habe ich die Anzeige beim Fragen und Antworten verbessert. Man kann jetzt 
 - [ ] Das Geldsystem testen und mögliche Fehler beim Speichern und Laden beheben.
 
 **Joshua**
-- [ ] Den Ballstühlen die Sitzfunktion hinzufügen (dezentral a.)
+- [x] Den Ballstühlen die Sitzfunktion hinzufügen (dezentral a.)
 - [ ] Eine Wand zwischen normalen Stühlen und den Fussball Stühlen erstellen damit man erst mit den Fussball Stühlen spielen kann wenn man einen genauen Geld betrag hat.
 - [ ] Map zum Stadion wechseln
 - [ ] Gestaltung der Map anpassen. Mehr in Richtung Fussball
