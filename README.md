@@ -214,3 +214,5 @@ Heute habe ich mich mit dem Geldsystem beschäftigt, weil das Geld vorher beim V
 - [x] Map zum Stadion wechseln
 - [x] Gestaltung der Map anpassen. Mehr in Richtung Fussball
 - [x] Easter eggs hinzufügen
+
+Heute habe ich zuerst mit Maja zusammen den neuen Ballstühlen die Sitzfunktion hinzugefügt. Anschliessend haben wir zusammen eine Wand zwischen den normalen und den neuen Ballstühlen erstellt.  Danach haben wir die Funktion erstellt, dass man erst mit einem bestimmten Geldbetrag durch die Wand gehen kann und mit den neuen Skins spielen. Als Nächstes habe ich die Map in ein Fussballstadion umgestaltet und das ganze Design mehr in Richtung Fussball verändert. Zum Schluss haben wir noch einen Goldenen Ball der Geld gibt auf der Map als Easter egg versteckt.
