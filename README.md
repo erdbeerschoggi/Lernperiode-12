@@ -185,7 +185,9 @@ Heute habe ich die Anzeige beim Fragen und Antworten verbessert. Man kann jetzt 
 - [x] Spielernamen als Übersicht anzeigen: Alle möglichen Fussballspieler mit ihrem Namen anzeigen.
 - [x] Spieler ausschliessen können: Namen durch Anklicken durchstreichen und durch erneutes Anklicken wieder aktivieren. Bei einer neuen Runde werden alle Markierungen zurückgesetzt.
 
-Die Oberfläche wurde an den ursprünglichen Spielstil angepasst. Neu gibt es einen kurzen Konfetti-Effekt beim Sieg und eine Übersicht aller Fussballspielernamen. Namen können durch Anklicken ausgeschlossen und wieder aktiviert werden. Bei jeder neuen Runde werden die Markierungen zurückgesetzt. 
+Ich habe die Oberfläche wieder an das ursprüngliche Design angepasst: mit dunklen, leicht transparenten Flächen, abgerundeten Buttons und blauen Umrandungen. Die Steuerung zeigt weiterhin nur die Aktionen an, die zum aktuellen Spielzug passen.
+Neu gibt es eine Übersicht aller 60 Fussballspielernamen. Durch Anklicken kann man Namen durchstreichen und durch erneutes Anklicken wieder aktivieren. So kann der Spieler nach jeder beantworteten Frage unpassende Fussballspieler ausschliessen und die Auswahl für seinen nächsten Rateversuch eingrenzen. Eine Anzeige zählt die verbleibenden Namen. Die Markierungen sind nur für den jeweiligen Spieler sichtbar und werden bei jeder neuen Runde zurückgesetzt. Auf kleinen Bildschirmen öffnet man die Übersicht über «PLAYERS».
+Zusätzlich erscheint beim Gewinner nach einem richtigen Rateversuch ein kurzer Konfetti-Effekt. 
 
 **Maja**
 - [x] Den Ballstühlen die Sitzfunktion hinzufügen 
