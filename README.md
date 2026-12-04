@@ -200,11 +200,13 @@ Heute habe ich mit den Ballstühlen die Sitzfunktion hinzugefügt und auf der an
 
 
 **Mina**
-- [ ] Herausfinden, warum das Geld beim Verlassen des Spiels nicht richtig gespeichert wird.
-- [ ] Das Geldsystem mit dem DataStoreService von Roblox verbinden.
-- [ ] Dafür sorgen, dass das Guthaben eines Spielers beim Verlassen gespeichert wird.
-- [ ] Eine Funktion einbauen, die das gespeicherte Geld beim erneuten Beitreten wieder lädt.
-- [ ] Das Geldsystem testen und mögliche Fehler beim Speichern und Laden beheben.
+- [x] Herausfinden, warum das Geld beim Verlassen des Spiels nicht richtig gespeichert wird.
+- [x] Das Geldsystem mit dem DataStoreService von Roblox verbinden.
+- [x] Dafür sorgen, dass das Guthaben eines Spielers beim Verlassen gespeichert wird.
+- [x] Eine Funktion einbauen, die das gespeicherte Geld beim erneuten Beitreten wieder lädt.
+- [x] Das Geldsystem testen und mögliche Fehler beim Speichern und Laden beheben.
+
+Heute habe ich mich mit dem Geldsystem beschäftigt, weil das Geld vorher beim Verlassen des Spiels nicht gespeichert wurde. Dafür habe ich den DataStoreService eingebaut und den Code angepasst, damit das Geld beim Verlassen gespeichert und beim erneuten Beitreten wieder geladen wird. Ausserdem habe ich eine automatische Speicherfunktion hinzugefügt. Danach habe ich das Ganze mit dem Easter Egg getestet, indem ich 50 CHF gesammelt habe. Nach dem Neustart waren die 50 CHF immer noch da. Somit funktioniert das Geldspeichern jetzt.
 
 **Joshua**
 - [x] Den Ballstühlen die Sitzfunktion hinzufügen
